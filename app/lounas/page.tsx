@@ -4,11 +4,11 @@ export default function LunchPage() {
   return (
     <main>
       <LunchMenu dates={[
-          "2026-11-14",
-          "2026-12-15",
-          "2026-12-16",
-          "2026-12-17",
-          "2026-12-18",
+          "2026-12-21",
+          "2026-12-22",
+          "2026-12-23",
+          "2026-12-24",
+          "2026-12-25",
         ]} initialDay={"maanantai"} />
     </main>
   );

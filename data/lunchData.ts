@@ -6,19 +6,15 @@ export const lunchData: LunchDay[] = [
     label: "Maanantai",
     items: [
       {
-        name: "Tomaatti-vuohenjuustokeitto (L, G)",
+        name: "Hernekeitto (L, G)",
         description: "",
       },
       {
-        name: "Pasta carbonara (L, G)",
+        name: "Salami Kiusaus (L, G)",
         description: "",
       },
       {
-        name: "Porssa Leike, pippurikastike (L)",
-        description: "",
-      },
-      {
-        name: "Porkkanakakku, vaniljakastike (L, G)",
+        name: "Porsaanleike, valkosipulimajoneesi (L)",
         description: "",
       },
     ],
@@ -28,19 +24,15 @@ export const lunchData: LunchDay[] = [
     label: "Tiistai",
     items: [
       {
-        name: "Porkkanakeitto (L, G)",
+        name: "Makkarakeitto (L, G)",
         description: "",
       },
       {
-        name: "Chicken Tikka (L, G)",
+        name: "Pesto kana (L, G)",
         description: "",
       },
       {
-        name: "Porsaanleike (L), sinappikastike (L)",
-        description: "",
-      },
-      {
-        name: "Mango mousse (L, G)",
+        name: "BBQ-Possu (L, G)",
         description: "",
       },
     ],
@@ -50,19 +42,15 @@ export const lunchData: LunchDay[] = [
     label: "Keskiviikko",
     items: [
       {
-        name: "Lohikeitto (L, G)",
+        name: "Tomaatti-vuohenjuustokeitto (L, G)",
         description: "",
       },
       {
-        name: "Sipulipihvi, tomaattikastike (L)",
+        name: "Jauhelihapihvi, tomaattikastike (L, G)",
         description: "",
       },
       {
-        name: "Svitsin leike",
-        description: "",
-      },
-      {
-        name: "Vadelma smoothie (L, G)",
+        name: "Kampela, tartarkastike (L)",
         description: "",
       },
     ],
@@ -72,22 +60,9 @@ export const lunchData: LunchDay[] = [
     label: "Torstai",
     items: [
       {
-        name: "Hernekeitto (L, G)",
+        name: "Suljettu",
         description: "",
       },
-      {
-        name: "Pesto kana (L, G)",
-        description: "",
-      },
-      {
-        name: "Uunimakkara (L, G)",
-        description: "",
-      },
-      {
-        name: "Pannukakku (L), mansikkarahka (L, G), Vaniljavadolla (L, G)",
-        description: "",
-      },
-    
     ],
   },
   {
@@ -95,19 +70,7 @@ export const lunchData: LunchDay[] = [
     label: "Perjantai",
     items: [
       {
-        name: "Kanakeitto (L, G)",
-        description: "",
-      },
-      {
-        name: "Lohi kuisus(L, G)",
-        description: "",
-      },
-      {
-        name: "Porsaanleike (L), valkosipulimajoneesi (L)",
-        description: "",
-      },
-      {
-        name: "Hedelmäsalaatti",
+        name: "Suljettu",
         description: "",
       },
     ],
