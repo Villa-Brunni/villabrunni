@@ -1,8 +1,10 @@
+
 import type { Metadata } from "next";
 import "./globals.css";
 
 import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
+import ChristmasHoursPopup from "@/components/layout/ChristmasHoursPopup";
 
 export const metadata: Metadata = {
   title: "Villa Brunni | Trattoria",
@@ -19,8 +21,12 @@ export default function RootLayout({
     <html lang="fi">
       <body className="min-h-screen">
         <Header />
+
         {children}
+
         <Footer />
+
+        <ChristmasHoursPopup />
       </body>
     </html>
   );
