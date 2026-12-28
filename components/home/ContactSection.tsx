@@ -8,26 +8,13 @@ const restaurant = {
   mapUrl: "https://www.google.com/maps?q=Villa+Brunni&output=embed",
 };
 
-// CHRISTMAS OPENING HOURS: 23.12.–27.12.2026
-const openingHours = [
-  { day: "Keskiviikko 23.12.", hours: "10:30–14:30", open: true },
-  { day: "Torstai 24.12.", hours: "Suljettu", open: false },
-  { day: "Perjantai 25.12.", hours: "Suljettu", open: false },
-  { day: "Lauantai 26.12.", hours: "Suljettu", open: false },
-  { day: "Sunnuntai 27.12.", hours: "11:00–21:00", open: true },
-];
-
-/*
 // REGULAR OPENING HOURS
-// Restore these after the Christmas period.
-
 const openingHours = [
   { day: "Maanantai–Torstai", hours: "10:30–21:00" },
   { day: "Perjantai", hours: "10:30–04:00" },
   { day: "Lauantai", hours: "11:00–04:00" },
   { day: "Sunnuntai", hours: "11:00–21:00" },
 ];
-*/
 
 export default function ContactSection() {
   return (
@@ -103,18 +90,14 @@ export default function ContactSection() {
             </div>
           </div>
 
-          {/* Christmas Opening Hours */}
+          {/* Regular Opening Hours */}
           <div className="flex gap-4">
             <Clock className="mt-1 size-5 shrink-0 text-olive" />
 
             <div className="w-full">
               <h3 className="font-semibold text-olive-dark">
-                Joulun aukioloajat
+                Aukioloajat
               </h3>
-
-              <p className="mt-1 text-xs text-olive-dark/60">
-                23.12.–27.12.2026
-              </p>
 
               <div className="mt-4 space-y-3">
                 {openingHours.map((item) => (
@@ -126,22 +109,14 @@ export default function ContactSection() {
                       {item.day}
                     </span>
 
-                    <span
-                      className={`font-medium ${
-                        item.open
-                          ? "text-olive"
-                          : "text-red-700"
-                      }`}
-                    >
+                    <span className="font-medium text-olive">
                       {item.hours}
                     </span>
                   </div>
                 ))}
               </div>
 
-              {/* Late Night Menu - Temporarily hidden during Christmas */}
-
-              {/*
+              {/* Late Night Menu */}
               <div className="mt-5 rounded-lg border border-gold/40 bg-gold/10 p-4">
                 <h4 className="font-semibold text-olive-dark">
                   Myöhäisillan menu
@@ -157,8 +132,6 @@ export default function ContactSection() {
                   sulkemisaikaa.
                 </p>
               </div>
-              */}
-
             </div>
           </div>
 
