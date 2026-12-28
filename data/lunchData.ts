@@ -6,15 +6,15 @@ export const lunchData: LunchDay[] = [
     label: "Maanantai",
     items: [
       {
-        name: "Hernekeitto (L, G)",
+        name: "Bataattisosekeitto (L, G)",
         description: "",
       },
       {
-        name: "Salami Kiusaus (L, G)",
+        name: "Lohipasta (L)",
         description: "",
       },
       {
-        name: "Porsaanleike, valkosipulimajoneesi (L)",
+        name: "Porsaanleike, pippurikastike (L)",
         description: "",
       },
     ],
@@ -24,15 +24,15 @@ export const lunchData: LunchDay[] = [
     label: "Tiistai",
     items: [
       {
-        name: "Makkarakeitto (L, G)",
+        name: "Jahuelihakeitto (L, G)",
         description: "",
       },
       {
-        name: "Pesto kana (L, G)",
+        name: "Pyttipannu (L, G)",
         description: "",
       },
       {
-        name: "BBQ-Possu (L, G)",
+        name: "Oskarinleike, choronkastike (L)",
         description: "",
       },
     ],
@@ -42,15 +42,15 @@ export const lunchData: LunchDay[] = [
     label: "Keskiviikko",
     items: [
       {
-        name: "Tomaatti-vuohenjuustokeitto (L, G)",
+        name: "Lohikeitto (L, G)",
         description: "",
       },
       {
-        name: "Jauhelihapihvi, tomaattikastike (L, G)",
+        name: "Chili con carne (L, G)",
         description: "",
       },
       {
-        name: "Kampela, tartarkastike (L)",
+        name: "Porsaanleike, valkosipulimajoneesi (L)",
         description: "",
       },
     ],
@@ -60,7 +60,15 @@ export const lunchData: LunchDay[] = [
     label: "Torstai",
     items: [
       {
-        name: "Suljettu",
+        name: "Hernekeitto (L, G)",
+        description: "",
+      },
+      {
+        name: "Pippurikana (L, G)",
+        description: "",
+      },
+      {
+        name: "Porsaanleike, Aura-kermakastike (L)",
         description: "",
       },
     ],
@@ -70,7 +78,15 @@ export const lunchData: LunchDay[] = [
     label: "Perjantai",
     items: [
       {
-        name: "Suljettu",
+        name: "Kanakeitto (L, G)",
+        description: "",
+      },
+      {
+        name: "Lohi, hollandaisekastike (L, G)",
+        description: "",
+      },
+      {
+        name: "Hawain leike (L)",
         description: "",
       },
     ],
