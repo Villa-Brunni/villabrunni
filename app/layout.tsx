@@ -4,7 +4,6 @@ import "./globals.css";
 
 import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
-import ChristmasHoursPopup from "@/components/layout/ChristmasHoursPopup";
 
 export const metadata: Metadata = {
   title: "Villa Brunni | Trattoria",
@@ -26,7 +25,6 @@ export default function RootLayout({
 
         <Footer />
 
-        <ChristmasHoursPopup />
       </body>
     </html>
   );
