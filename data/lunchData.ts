@@ -73,22 +73,14 @@ export const lunchData: LunchDay[] = [
       },
     ],
   },
-  {
-    day: "perjantai",
-    label: "Perjantai",
-    items: [
-      {
-        name: "Kanakeitto (L, G)",
-        description: "",
-      },
-      {
-        name: "Lohi, hollandaisekastike (L, G)",
-        description: "",
-      },
-      {
-        name: "Hawain leike (L)",
-        description: "",
-      },
-    ],
-  },
+ {
+  day: "perjantai",
+  label: "Perjantai",
+  items: [
+    {
+      name: "Suljettu",
+      description: "Lounas on suljettu perjantaina.",
+    },
+  ],
+},
 ];
